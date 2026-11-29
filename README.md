@@ -49,6 +49,14 @@ Xiaomi 13（fuxi）/ Android 17 / KernelSU + LSPosed 2.2.1（API 102）。
 - 酷安：https://www.coolapk.com/u/25714013
 - 抖音：https://v.douyin.com/7IfRQAa4kos/
 
+## 支持
+
+如果这个模块帮到你，可以请我喝个水：
+
+<p align="center">
+  <img src="reward_qr.png" width="260" alt="赞赏码">
+</p>
+
 ---
 
 作者：7513（[@lubenjian88](https://github.com/lubenjian88)）
