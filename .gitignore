@@ -1,0 +1,21 @@
+# 构建产物
+build/
+.gradle/
+out/
+*.apk
+*.aab
+
+# 本地环境
+local.properties
+build.sh
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 日志与临时文件
+*.log
+
+# 发布材料（走 GitHub Release，不进仓库）
+dist/
